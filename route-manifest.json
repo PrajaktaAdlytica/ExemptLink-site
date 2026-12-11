@@ -1,9 +1,15 @@
 [
   {
+    "route": "/team",
+    "title": "Meet the ExemptLink team",
+    "hero": "visuals/heroes/hero-about.svg",
+    "sections": 1
+  },
+  {
     "route": "/",
     "title": "Connect every exempt sale to its supporting certificate",
     "hero": "visuals/heroes/hero-home.svg",
-    "sections": 11
+    "sections": 12
   },
   {
     "route": "/workflows",

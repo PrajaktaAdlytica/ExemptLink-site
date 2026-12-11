@@ -42,7 +42,7 @@ for path in ROOT.rglob('*.css'):
  for ref in re.findall(r'url\([\'\"]?([^\)\'\"]+)',path.read_text()):
   if not ref.startswith('data:') and not (path.parent/ref).is_file():errors.append(str(path)+' missing CSS asset '+ref)
 manifest=json.loads((SITE/'route-manifest.json').read_text())
-if len(manifest)!=30 or len({r['route'] for r in manifest})!=30:errors.append('Route manifest coverage invalid')
+if len(manifest)!=31 or len({r['route'] for r in manifest})!=31 or not any(r['route']=='/team' for r in manifest):errors.append('Route manifest coverage invalid')
 result={'html_files':len(pages),'SVG_files':svg_count,'IA_routes':len(manifest),'fixture_rows':10,'control_total_minor':1600000,'errors':errors}
 (SITE/'qa/static-checks.json').write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps(result))
