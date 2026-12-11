@@ -69,7 +69,7 @@
     "route": "/about",
     "title": "About the ExemptLink research",
     "hero": "visuals/heroes/hero-about.svg",
-    "sections": 6
+    "sections": 7
   },
   {
     "route": "/request-pilot",
